@@ -1,541 +1,895 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neuva（ニューヴァ）｜通じる自信への最短ルート</title>
+    <meta
+      name="description"
+      content="仕事・旅・留学。目標から逆算する英会話スクール Neuva。伸び悩みを終わらせ、通じる自信を最短ルートで。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://api.fontshare.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=M+PLUS+2:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media = 'all'"
+    />
+    <link
+      href="https://api.fontshare.com/v2/css?f[]=chillax@600&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media = 'all'"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Neuva（ニューヴァ）｜通じる自信への最短ルート</title>
-  <meta name="description" content="仕事・旅・留学。目標から逆算する英会話スクール Neuva。伸び悩みを終わらせ、通じる自信を最短ルートで。">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://api.fontshare.com">
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=M+PLUS+2:wght@400;500;700;900&display=swap"
-    rel="stylesheet">
-  <link href="https://api.fontshare.com/v2/css?f[]=chillax@600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css">
-</head>
-
-<body>
-  <header class="header">
-    <div class="header__inner">
-      <a href="#top" class="logo">
-        <span class="logo__mark">Neuva</span>
-        <span class="logo__sub">英会話スクール【ニューヴァ】</span>
-      </a>
-      <nav class="nav" id="nav" aria-label="メインメニュー">
-        <ul class="nav__list">
-          <li><a href="#worries">お悩み</a></li>
-          <li><a href="#mechanism">上達の仕組み</a></li>
-          <li><a href="#style">学び方</a></li>
-          <li><a href="#points">選ばれる理由</a></li>
-          <li><a href="#price">料金</a></li>
-          <li><a href="#faq">FAQ</a></li>
-        </ul>
-      </nav>
-      <a href="#cta" class="btn btn--cta btn--header">無料体験レッスンはこちら</a>
-      <button class="hamburger" id="hamburger" type="button" aria-label="メニューを開く" aria-expanded="false"
-        aria-controls="nav">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </header>
-
-  <main id="top">
-    <section class="hero">
-      <div class="hero__media" aria-hidden="true">
-        <picture>
-          <source media="(max-width: 768px)" srcset="./images/pexels-girl-1867092-classroom-v7-sp.webp"
-            type="image/webp">
-          <source srcset="./images/pexels-girl-1867092-classroom-v7-pc.webp" type="image/webp">
-          <img src="./images/pexels-girl-1867092-classroom-v7-pc.jpg" alt="英会話教室で微笑む白人女性" width="1920" height="1280"
-            loading="eager" decoding="async" fetchpriority="high">
-        </picture>
+  <body>
+    <header class="header">
+      <div class="header__inner">
+        <a href="#top" class="logo">
+          <span class="logo__mark">Neuva</span>
+          <span class="logo__sub">英会話スクール【ニューヴァ】</span>
+        </a>
+        <nav class="nav" id="nav" aria-label="メインメニュー">
+          <ul class="nav__list">
+            <li><a href="#worries">お悩み</a></li>
+            <li><a href="#mechanism">上達の仕組み</a></li>
+            <li><a href="#style">学び方</a></li>
+            <li><a href="#points">選ばれる理由</a></li>
+            <li><a href="#price">料金</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+        <a href="#cta" class="btn btn--cta btn--header"
+          >無料体験レッスンはこちら</a
+        >
+        <button
+          class="hamburger"
+          id="hamburger"
+          type="button"
+          aria-label="メニューを開く"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          <span></span><span></span><span></span>
+        </button>
       </div>
-      <div class="hero__inner">
-        <div class="hero__copy">
-          <p class="hero__lead">仕事も、旅も、留学も。</p>
-          <h1 class="hero__title">
-            <span>通じる自信<small class="hero__title-small">への</small></span><br>
-            <span>最短ルート</span>
-          </h1>
-          <p class="hero__text">目標から逆算して設計する個別の<br>プランにより伸び悩みを終わらせ、<br>通じる実感まで伴走します。</p>
-          <div class="hero__badges">
-            <div class="badge">
-              <p class="badge__label">レッスン満足度</p>
-              <p class="badge__num">96.2<span>%</span></p>
-            </div>
-            <div class="badge">
-              <p class="badge__label">目標設計実施率</p>
-              <p class="badge__num">100<span>%</span></p>
-            </div>
-          </div>
-          <aside class="price-entry" aria-label="料金の目安">
-            <p class="price-entry__text">
-              月々<span class="price-entry__yen">11,000</span>円〜で、駅前もオンラインも。
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero__media" aria-hidden="true">
+          <picture>
+            <source
+              media="(max-width: 768px)"
+              srcset="./images/pexels-girl-1867092-classroom-v7-sp.webp"
+              type="image/webp"
+            />
+            <source
+              srcset="./images/pexels-girl-1867092-classroom-v7-pc.webp"
+              type="image/webp"
+            />
+            <img
+              src="./images/pexels-girl-1867092-classroom-v7-pc.jpg"
+              alt="英会話教室で微笑む白人女性"
+              width="1920"
+              height="1280"
+              loading="eager"
+              decoding="async"
+              fetchpriority="high"
+            />
+          </picture>
+        </div>
+        <div class="hero__inner">
+          <div class="hero__copy">
+            <p class="hero__lead">仕事も、旅も、留学も。</p>
+            <h1 class="hero__title">
+              <span
+                >通じる自信<small class="hero__title-small">への</small></span
+              ><br />
+              <span>最短ルート</span>
+            </h1>
+            <p class="hero__text">
+              目標から逆算して設計する個別の<br />プランにより伸び悩みを終わらせ、<br />通じる実感まで伴走します。
             </p>
-            <a href="#price" class="price-entry__link">料金を見る</a>
-          </aside>
+            <div class="hero__badges">
+              <div class="badge">
+                <p class="badge__label">レッスン満足度</p>
+                <p class="badge__num">96.2<span>%</span></p>
+              </div>
+              <div class="badge">
+                <p class="badge__label">目標設計実施率</p>
+                <p class="badge__num">100<span>%</span></p>
+              </div>
+            </div>
+            <aside class="price-entry" aria-label="料金の目安">
+              <p class="price-entry__text">
+                月々<span class="price-entry__yen">11,000</span
+                >円〜で、駅前もオンラインも。
+              </p>
+              <a href="#price" class="price-entry__link">料金を見る</a>
+            </aside>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="teachers" id="teachers">
-      <div class="inner">
-        <h2 class="sec-title sec-title--ink">経験豊富なネイティヴ講師が待っています</h2>
-        <p class="sec-lead">ぜひ体験レッスンで、「通じた」感覚を先に味わってください！</p>
-        <ul class="teachers__list">
-          <li class="teachers__item teachers__item--1">
-            <picture>
-              <source srcset="./images/teacher-1-cutout.webp" type="image/webp">
-              <img src="./images/teacher-1-cutout.png" alt="英会話講師のイメージ" width="800" height="1067" loading="lazy"
-                decoding="async">
-            </picture>
-          </li>
-          <li class="teachers__item teachers__item--2">
-            <picture>
-              <source srcset="./images/teacher-2-cutout.webp" type="image/webp">
-              <img src="./images/teacher-2-cutout.png" alt="英会話講師のイメージ" width="800" height="1067" loading="lazy"
-                decoding="async">
-            </picture>
-          </li>
-          <li class="teachers__item teachers__item--3">
-            <picture>
-              <source srcset="./images/teacher-3-cutout.webp" type="image/webp">
-              <img src="./images/teacher-3-cutout.png" alt="英会話講師のイメージ" width="800" height="1067" loading="lazy"
-                decoding="async">
-            </picture>
-          </li>
+      <section class="teachers" id="teachers">
+        <div class="inner">
+          <h2 class="sec-title sec-title--ink">
+            経験豊富なネイティヴ講師が待っています
+          </h2>
+          <p class="sec-lead">
+            ぜひ体験レッスンで、「通じた」感覚を先に味わってください！
+          </p>
+          <ul class="teachers__list">
+            <li class="teachers__item teachers__item--1">
+              <picture>
+                <source
+                  srcset="./images/teacher-1-cutout.webp"
+                  type="image/webp"
+                />
+                <img
+                  src="./images/teacher-1-cutout.png"
+                  alt="英会話講師のイメージ"
+                  width="800"
+                  height="1067"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </li>
+            <li class="teachers__item teachers__item--2">
+              <picture>
+                <source
+                  srcset="./images/teacher-2-cutout.webp"
+                  type="image/webp"
+                />
+                <img
+                  src="./images/teacher-2-cutout.png"
+                  alt="英会話講師のイメージ"
+                  width="800"
+                  height="1067"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </li>
+            <li class="teachers__item teachers__item--3">
+              <picture>
+                <source
+                  srcset="./images/teacher-3-cutout.webp"
+                  type="image/webp"
+                />
+                <img
+                  src="./images/teacher-3-cutout.png"
+                  alt="英会話講師のイメージ"
+                  width="800"
+                  height="1067"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </li>
+          </ul>
+          <p class="teachers__note">
+            体験当日は、状況ヒアリング → 体験レッスン →
+            あなた専用プラン、の順で進みます。
+          </p>
+        </div>
+      </section>
+
+      <section class="cta-mid" aria-labelledby="cta-mid-title">
+        <h2 class="cta-mid__catch" id="cta-mid-title">
+          体験して分かる、通じる感覚
+        </h2>
+        <a href="#cta" class="btn btn--cta btn--lg">
+          <span class="btn__badge">かんたん<br />60秒</span>
+          無料体験レッスンはこちら
+        </a>
+      </section>
+
+      <section class="worries" id="worries">
+        <div class="inner">
+          <h2 class="sec-title">こんなお悩み、ありませんか？</h2>
+          <ul class="worry-list">
+            <li>
+              <span class="worry-list__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" focusable="false">
+                  <path
+                    class="worry-list__scribble"
+                    d="M8 24C2 17 18 4 29 5C40 6 35 19 24 25C15 30 12 28 16 24C21 19 32 16 34 20C37 25 28 33 23 34C17 36 22 29 29 28C38 26 34 36 28 39C24 41 27 36 31 36C35 36 33 41 31 42L34 46"
+                  ></path>
+                </svg>
+              </span>
+              <p>
+                勉強はしてきたのに、<strong>自分の英語に自信がもてない…</strong>
+              </p>
+            </li>
+            <li>
+              <span class="worry-list__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" focusable="false">
+                  <path
+                    class="worry-list__scribble"
+                    d="M8 24C2 17 18 4 29 5C40 6 35 19 24 25C15 30 12 28 16 24C21 19 32 16 34 20C37 25 28 33 23 34C17 36 22 29 29 28C38 26 34 36 28 39C24 41 27 36 31 36C35 36 33 41 31 42L34 46"
+                  ></path>
+                </svg>
+              </span>
+              <p>
+                単語も文法も知っているのに、<strong
+                  >会話になると頭が真っ白…</strong
+                >
+              </p>
+            </li>
+            <li>
+              <span class="worry-list__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" focusable="false">
+                  <path
+                    class="worry-list__scribble"
+                    d="M8 24C2 17 18 4 29 5C40 6 35 19 24 25C15 30 12 28 16 24C21 19 32 16 34 20C37 25 28 33 23 34C17 36 22 29 29 28C38 26 34 36 28 39C24 41 27 36 31 36C35 36 33 41 31 42L34 46"
+                  ></path>
+                </svg>
+              </span>
+              <p>
+                仕事・留学・旅の目標はあるのに、<strong
+                  >どう学ぶべきか分からない…</strong
+                >
+              </p>
+            </li>
+            <li>
+              <span class="worry-list__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" focusable="false">
+                  <path
+                    class="worry-list__scribble"
+                    d="M8 24C2 17 18 4 29 5C40 6 35 19 24 25C15 30 12 28 16 24C21 19 32 16 34 20C37 25 28 33 23 34C17 36 22 29 29 28C38 26 34 36 28 39C24 41 27 36 31 36C35 36 33 41 31 42L34 46"
+                  ></path>
+                </svg>
+              </span>
+              <p>
+                仕事や学校が忙しく、<strong
+                  >学習がいつも途中で止まってしまう…</strong
+                >
+              </p>
+            </li>
+          </ul>
+          <p class="worries__answer">
+            Neuvaは、その悩みを「最短ルート」でほどきます！
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="mechanism"
+        id="mechanism"
+        aria-labelledby="mechanism-title"
+      >
+        <div class="inner">
+          <h2 class="sec-title sec-title--ink" id="mechanism-title">
+            <span class="sec-title__marker">通じる力までの、3ステップ</span>
+          </h2>
+          <p class="sec-lead">
+            「話して慣れる」土台に、ゴール逆算の仕組みを掛け合わせます！
+          </p>
+          <ol class="mechanism-list">
+            <li class="mechanism-item">
+              <span class="mechanism-item__num">1</span>
+              <h3>診断</h3>
+              <p>今の「通じる／通じない」の境界を、会話の中で確認します。</p>
+              <div class="mechanism-item__illust-frame">
+                <picture>
+                  <source
+                    srcset="./images/mech-diagnose.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    class="mechanism-item__illust"
+                    src="./images/mech-diagnose.png"
+                    alt=""
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
+            </li>
+            <li class="mechanism-item">
+              <span class="mechanism-item__num">2</span>
+              <h3>個別プラン</h3>
+              <p>
+                目標と週の時間から、あなたのためだけの学習プランを組み立てます。
+              </p>
+              <div class="mechanism-item__illust-frame">
+                <picture>
+                  <source srcset="./images/mech-plan.webp" type="image/webp" />
+                  <img
+                    class="mechanism-item__illust"
+                    src="./images/mech-plan.png"
+                    alt=""
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
+            </li>
+            <li class="mechanism-item">
+              <span class="mechanism-item__num">3</span>
+              <h3>通じるチェック</h3>
+              <p>定期的にAIで成長を数値化。伸び悩みを感覚で終わらせません。</p>
+              <div class="mechanism-item__illust-frame">
+                <picture>
+                  <source srcset="./images/mech-check.webp" type="image/webp" />
+                  <img
+                    class="mechanism-item__illust"
+                    src="./images/mech-check.png"
+                    alt=""
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="style" id="style">
+        <div class="inner">
+          <h2 class="sec-title sec-title--ink">
+            <span class="sec-title__marker"
+              >個別プランの中で、4つの学び方を組み合わせる</span
+            >
+          </h2>
+          <p class="sec-lead">
+            通学・オンライン・ライブ・アプリ。あなたのゴールと週の時間に合わせて、必要なものを選んで自由に組み立てられます。
+          </p>
+          <div class="style-grid">
+            <article class="style-card">
+              <p class="style-card__label">通学</p>
+              <h3>駅近キャンパス</h3>
+              <p>
+                担当講師と対面で話す量を確保。通じる実感をいちばん早く積めます。
+              </p>
+              <picture>
+                <source srcset="./images/style-campus.webp" type="image/webp" />
+                <img
+                  class="style-card__photo"
+                  src="./images/style-campus.jpg"
+                  alt="室内で教室に座っている外国人講師と日本人生徒"
+                  width="640"
+                  height="360"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </article>
+            <article class="style-card">
+              <p class="style-card__label">オンライン</p>
+              <h3>ネイティヴ講師の教材動画</h3>
+              <p>好きな場所と時間で学ぶ。業界屈指のコンテンツ量。</p>
+              <picture>
+                <source
+                  srcset="./images/style-online-v2.webp"
+                  type="image/webp"
+                />
+                <img
+                  class="style-card__photo"
+                  src="./images/style-online-v2.jpg"
+                  alt="自宅の部屋で夜オンライン学習をしている女性"
+                  width="640"
+                  height="360"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </article>
+            <article class="style-card">
+              <p class="style-card__label">ライブ授業</p>
+              <h3>本番を想定した授業</h3>
+              <p>通学と同じように、講師とビデオ通話で会話レッスン。</p>
+              <picture>
+                <source srcset="./images/style-live.webp" type="image/webp" />
+                <img
+                  class="style-card__photo"
+                  src="./images/style-live.jpg"
+                  alt="自宅でパソコンのビデオ通話で授業を受ける後ろ姿の男性"
+                  width="640"
+                  height="360"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </article>
+            <article class="style-card">
+              <p class="style-card__label">アプリ</p>
+              <h3>専用アプリですきま復習</h3>
+              <p>レッスンのフレーズを定着。クセになる人続出の専用アプリ。</p>
+              <picture>
+                <source srcset="./images/style-app-v2.webp" type="image/webp" />
+                <img
+                  class="style-card__photo"
+                  src="./images/style-app-v2.jpg"
+                  alt="電車をホームで待ちながらスマホアプリで学ぶ女性"
+                  width="640"
+                  height="360"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </article>
+          </div>
+          <p class="style__note">
+            どの組み合わせにするかは、体験時の<strong>個別学習プラン</strong>で一緒に決めます。
+          </p>
+        </div>
+      </section>
+
+      <section class="points" id="points">
+        <div class="inner">
+          <h2 class="sec-title sec-title--ink">
+            <span class="sec-title__marker"
+              >Neuvaが選ばれる<span class="num">3</span>つの理由</span
+            >
+          </h2>
+
+          <article class="point-card">
+            <p class="point-tag">POINT 1</p>
+            <h3>一人ひとりに合わせた、学習プラン設計</h3>
+            <div class="point-card__body">
+              <div class="point-card__illust">
+                <picture>
+                  <source
+                    srcset="./images/point1-plan-v3.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="./images/point1-plan-v3.png"
+                    alt="目標から逆算した個別学習プランのイメージ"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
+              <p>
+                みんな同じカリキュラムではありません。仕事・旅・留学など、あなたのゴールと週の時間から<strong>学習プランを個別にカスタマイズ</strong>します。通学・オンライン・ライブ・アプリ、必要な組み合わせだけを組み立てる、Neuvaの最短ルート。
+              </p>
+            </div>
+          </article>
+
+          <article class="point-card">
+            <p class="point-tag">POINT 2</p>
+            <h3>ネイティヴ講師と話し、「通じる自信」を見える化</h3>
+            <div class="point-card__body">
+              <div class="point-card__illust">
+                <picture>
+                  <source
+                    srcset="./images/point2-speak-v3.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="./images/point2-speak-v3.png"
+                    alt="外国人講師との会話と成長の見える化のイメージ"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
+              <p>
+                ネイティヴ講師とのレッスンで「通じた瞬間」を積み重ねます。体験時のレベル診断と<strong>AI定期チェックで成長を数値化</strong>するので、「伸び悩み」を感覚で終わらせません。
+              </p>
+            </div>
+          </article>
+
+          <article class="point-card">
+            <p class="point-tag">POINT 3</p>
+            <h3>効率重視でも、月謝はお手頃</h3>
+            <div class="point-card__body">
+              <div class="point-card__illust">
+                <picture>
+                  <source
+                    srcset="./images/point3-flex-v3.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="./images/point3-flex-v3.png"
+                    alt="通学とオンラインを組み合わせた手頃な月謝のイメージ"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
+              <p>
+                高いスクールと比べても遜色のないレッスン内容です。<strong>通学とオンラインを組み合わせ</strong>、必要な分だけ月謝で続けられます。
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="price" id="price">
+        <div class="inner">
+          <h2 class="sec-title sec-title--ink">レッスンスタイル・授業料</h2>
+          <p class="sec-lead">
+            まずは2つの入り口から。体験時に最短ルートへ組み替えます。
+          </p>
+          <div
+            class="price-grid"
+            role="radiogroup"
+            aria-label="料金プランを選択"
+          >
+            <article
+              class="price-card"
+              role="radio"
+              aria-checked="false"
+              tabindex="-1"
+              data-plan="ライトプラン"
+            >
+              <p class="price-card__rec">気軽に始めたい方におすすめ</p>
+              <h3>ライトプラン</h3>
+              <p class="price-card__desc">
+                習慣化と基礎の「通じる」を作るグループレッスン。
+              </p>
+              <ul class="tags">
+                <li>初心者</li>
+                <li>習慣化</li>
+                <li>基礎</li>
+                <li>効率</li>
+              </ul>
+              <dl class="price-card__meta">
+                <div>
+                  <dt>人数</dt>
+                  <dd>最大6名</dd>
+                </div>
+                <div>
+                  <dt>時間</dt>
+                  <dd>50分 / 週1</dd>
+                </div>
+              </dl>
+              <p class="price-card__yen"><span>11,000</span>円／月（税込）</p>
+              <p class="price-card__note">入会金・教材費は体験時にご案内</p>
+              <span class="price-card__select" aria-hidden="true"
+                >このプランを選ぶ</span
+              >
+            </article>
+            <article
+              class="price-card is-selected"
+              role="radio"
+              aria-checked="true"
+              tabindex="0"
+              data-plan="ゴールプラン"
+            >
+              <p class="price-card__rec price-card__rec--hot">
+                本気で通じたい方におすすめ
+              </p>
+              <h3>ゴールプラン</h3>
+              <p class="price-card__desc">
+                少人数〜マンツーマンで、目標から逆算した実践式会話。
+              </p>
+              <ul class="tags">
+                <li>中級〜</li>
+                <li>実践</li>
+                <li>発信力</li>
+                <li>最短</li>
+              </ul>
+              <dl class="price-card__meta">
+                <div>
+                  <dt>人数</dt>
+                  <dd>最大3名 / 1対1</dd>
+                </div>
+                <div>
+                  <dt>時間</dt>
+                  <dd>50分 / 週1〜</dd>
+                </div>
+              </dl>
+              <p class="price-card__yen"><span>24,200</span>円／月（税込）〜</p>
+              <p class="price-card__note">
+                オンライン併用でコマ数を最適化できます
+              </p>
+              <span class="price-card__select" aria-hidden="true">選択中</span>
+            </article>
+          </div>
+          <p class="price-plan-status" aria-live="polite">
+            選択中のプラン：<strong>ゴールプラン</strong>
+          </p>
+          <ul class="check-box">
+            <li>毎週同じ曜日・時間で続けやすい</li>
+            <li>急な予定は振替可（プランによる）</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="voices">
+        <div class="inner">
+          <h2 class="sec-title sec-title--ink">こんな目標の方が学んでいます</h2>
+          <div class="voice-grid">
+            <article class="voice-card">
+              <picture class="voice-card__picture">
+                <source srcset="./images/voice-ks.webp" type="image/webp" />
+                <img
+                  class="voice-card__photo"
+                  src="./images/voice-ks.jpg"
+                  alt="会社員・男性30代の受講者イメージ"
+                  width="800"
+                  height="450"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <p class="voice-card__who">30代・K.S様</p>
+              <h3>海外拠点との会議で、自分の意見を言えるように</h3>
+              <p>
+                「通じないかも」が先に立っていたのが、ゴール設計のあと会話の型が決まりました。3ヶ月で会議の最後に一言足せるようになりました。
+              </p>
+            </article>
+
+            <article class="voice-card">
+              <picture class="voice-card__picture">
+                <source srcset="./images/voice-am.webp" type="image/webp" />
+                <img
+                  class="voice-card__photo"
+                  src="./images/voice-am.jpg"
+                  alt="語学留学を目指す女性20代の受講者イメージ"
+                  width="800"
+                  height="450"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <p class="voice-card__who">20代・A.M様</p>
+              <h3>語学学校に行く前に、授業についていける耳を</h3>
+              <p>
+                単語暗記ばかりで伸び悩んでいました。ライブと通学を組み合わせ、聞き取り→即返答の回路ができたのが大きいです。
+              </p>
+            </article>
+
+            <article class="voice-card">
+              <picture class="voice-card__picture">
+                <source srcset="./images/voice-yt.webp" type="image/webp" />
+                <img
+                  class="voice-card__photo"
+                  src="./images/voice-yt.jpg"
+                  alt="海外1人旅を目指す女性40代の受講者イメージ"
+                  width="800"
+                  height="450"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <p class="voice-card__who">40代・Y.T様</p>
+              <h3>ツアーじゃない旅で、現地の人と話したい</h3>
+              <p>
+                自信がなくて店員さんに聞けませんでした。短いフレーズを実戦で使ううちに、自分から声をかけられるようになりました。
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq" id="faq">
+        <div class="inner">
+          <h2 class="sec-title sec-title--ink">よくある質問</h2>
+          <div class="faq-list">
+            <details open>
+              <summary tabindex="0">
+                <span class="q">Q</span>英語に自信がなくても大丈夫ですか？
+              </summary>
+              <p>
+                はい。Neuvaの体験は「できない確認」ではなく、通じるための現在地確認です。初心者の方も、伸び悩み層の方も同じ流れで始められます。
+              </p>
+            </details>
+            <details>
+              <summary tabindex="0">
+                <span class="q">Q</span>効率よく上達できますか？
+              </summary>
+              <p>
+                目標から逆算して、必要な会話だけに絞ります。全部を均等にやるより、ゴールに効く順番で進めるのが最短ルートです。
+              </p>
+            </details>
+            <details>
+              <summary tabindex="0">
+                <span class="q">Q</span>みんな同じカリキュラムですか？
+              </summary>
+              <p>
+                いいえ。体験時のヒアリングとレベル診断をもとに、学習プランを一人ひとりカスタマイズします。教材も進度も、あなたのゴールに合わせて組み替えます。
+              </p>
+            </details>
+            <details>
+              <summary tabindex="0">
+                <span class="q">Q</span>月謝はどのくらいですか？
+              </summary>
+              <p>
+                ライトプランは税込11,000円／月から。ゴールプランは税込24,200円／月から。オンライン併用でコマの使い方を最適化できます。
+              </p>
+            </details>
+            <details>
+              <summary tabindex="0">
+                <span class="q">Q</span>通学とオンラインは併用できますか？
+              </summary>
+              <p>
+                できます。忙しい週はオンライン、通じる量を増やしたい週は通学、という使い方もできます。
+              </p>
+            </details>
+            <details>
+              <summary tabindex="0">
+                <span class="q">Q</span>留学や仕事の準備にも対応していますか？
+              </summary>
+              <p>
+                はい。語学学校・進学、英語を使う仕事、外資、海外ビジネス、一人旅まで、ゴール別に設計します。
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta" id="cta">
+        <div class="inner">
+          <p class="cta__catch">まずは、無料体験から。</p>
+          <h2>通じる自信への最短ルート</h2>
+          <form class="form" action="#" method="get">
+            <input type="hidden" name="plan" value="ゴールプラン" />
+            <label
+              ><span class="form__label-text"
+                >お名前<span class="form__required" aria-hidden="true"
+                  >*</span
+                ></span
+              ><input
+                type="text"
+                name="name"
+                autocomplete="name"
+                placeholder="山田 太郎"
+                required
+            /></label>
+            <label
+              ><span class="form__label-text"
+                >フリガナ<span class="form__required" aria-hidden="true"
+                  >*</span
+                ></span
+              ><input
+                type="text"
+                name="name_kana"
+                placeholder="ヤマダ タロウ"
+                required
+            /></label>
+            <label
+              ><span class="form__label-text"
+                >メールアドレス<span class="form__required" aria-hidden="true"
+                  >*</span
+                ></span
+              ><input
+                type="email"
+                name="email"
+                autocomplete="email"
+                placeholder="you@example.com"
+                required
+            /></label>
+            <label
+              ><span class="form__label-text"
+                >ご希望の目標<span class="form__required" aria-hidden="true"
+                  >*</span
+                ></span
+              >
+              <select name="goal" required>
+                <option value="" selected disabled>選択してください</option>
+                <option>英語を使う仕事・外資就職</option>
+                <option>海外ビジネス・海外移住</option>
+                <option>ツアーじゃない旅行・外国人と交流</option>
+                <option>留学（語学学校・大学・大学院 etc.）</option>
+                <option>その他</option>
+              </select>
+            </label>
+            <label
+              ><span class="form__label-text"
+                >ご希望の日付<span class="form__required" aria-hidden="true"
+                  >*</span
+                ></span
+              >
+              <input type="date" name="preferred_date" required />
+            </label>
+            <label
+              ><span class="form__label-text"
+                >ご希望の時間<span class="form__required" aria-hidden="true"
+                  >*</span
+                ></span
+              >
+              <select name="preferred_time" required>
+                <option value="" selected disabled>選択してください</option>
+                <option value="09:00">09:00</option>
+                <option value="09:30">09:30</option>
+                <option value="10:00">10:00</option>
+                <option value="10:30">10:30</option>
+                <option value="11:00">11:00</option>
+                <option value="11:30">11:30</option>
+                <option value="12:00">12:00</option>
+                <option value="12:30">12:30</option>
+                <option value="13:00">13:00</option>
+                <option value="13:30">13:30</option>
+                <option value="14:00">14:00</option>
+                <option value="14:30">14:30</option>
+                <option value="15:00">15:00</option>
+                <option value="15:30">15:30</option>
+                <option value="16:00">16:00</option>
+                <option value="16:30">16:30</option>
+                <option value="17:00">17:00</option>
+                <option value="17:30">17:30</option>
+                <option value="18:00">18:00</option>
+                <option value="18:30">18:30</option>
+                <option value="19:00">19:00</option>
+                <option value="19:30">19:30</option>
+                <option value="20:00">20:00</option>
+                <option value="20:30">20:30</option>
+                <option value="21:00">21:00</option>
+              </select>
+            </label>
+            <button type="submit" class="btn btn--cta btn--lg">
+              無料体験を予約する
+            </button>
+          </form>
+          <div class="phone-reservation">
+            <p class="phone-reservation__lead">お電話での予約はこちら</p>
+            <div class="phone-reservation__info">
+              <span class="phone-reservation__tag" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  width="16"
+                  height="16"
+                  focusable="false"
+                >
+                  <path
+                    d="M6.6 2.8 9.4 7a1.5 1.5 0 0 1-.2 1.8l-1.5 1.5a15.8 15.8 0 0 0 6 6l1.5-1.5a1.5 1.5 0 0 1 1.8-.2l4.2 2.8a1.5 1.5 0 0 1 .6 1.7l-.6 2.3a1.5 1.5 0 0 1-1.5 1.1C9.7 22.5 1.5 14.3 1.5 4.3a1.5 1.5 0 0 1 1.1-1.5l2.3-.6a1.5 1.5 0 0 1 1.7.6Z"
+                  />
+                </svg>
+              </span>
+              <a
+                class="phone-reservation__number"
+                href="tel:0120000000"
+                aria-label="電話で無料体験を予約する 0120-000-000"
+                >0120-000-000</a
+              >
+              <span class="phone-reservation__hours"
+                >受付 10:00–20:00（架空）</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <a class="page-top" href="#top" aria-label="ページ上部へ戻る">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="m6.5 14.5 5.5-5 5.5 5" />
+      </svg>
+      <span>TOP</span>
+    </a>
+
+    <footer class="footer">
+      <div class="footer__inner">
+        <p class="footer__logo">Neuva</p>
+        <ul>
+          <li><a href="#">会社概要</a></li>
+          <li><a href="#">プライバシーポリシー</a></li>
         </ul>
-        <p class="teachers__note">体験当日は、状況ヒアリング → 体験レッスン → あなた専用プラン、の順で進みます。</p>
+        <p class="copy">
+          ※本サイトは架空のデモサイトです。掲載の画像は素材であり、実在の企業・サービス・人物とは関係ありません。<br />
+          画像出典：<a href="https://www.pexels.com/ja-jp/" target="_blank"
+            >Pexels</a
+          ><br />
+          COPYRIGHT ©Neuva (Fictional) ALL RIGHTS RESERVED.
+        </p>
       </div>
-    </section>
+    </footer>
 
-    <section class="cta-mid" aria-labelledby="cta-mid-title">
-      <h2 class="cta-mid__catch" id="cta-mid-title">体験して分かる、通じる感覚</h2>
-      <a href="#cta" class="btn btn--cta btn--lg">
-        <span class="btn__badge">かんたん<br>60秒</span>
-        無料体験レッスンはこちら
-      </a>
-    </section>
-
-    <section class="worries" id="worries">
-      <div class="inner">
-        <h2 class="sec-title">こんなお悩み、ありませんか？</h2>
-        <ul class="worry-list">
-          <li>
-            <span class="worry-list__icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" focusable="false">
-                <path class="worry-list__scribble"
-                  d="M8 24C2 17 18 4 29 5C40 6 35 19 24 25C15 30 12 28 16 24C21 19 32 16 34 20C37 25 28 33 23 34C17 36 22 29 29 28C38 26 34 36 28 39C24 41 27 36 31 36C35 36 33 41 31 42L34 46">
-                </path>
-              </svg>
-            </span>
-            <p>勉強はしてきたのに、<strong>自分の英語に自信がもてない…</strong></p>
-          </li>
-          <li>
-            <span class="worry-list__icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" focusable="false">
-                <path class="worry-list__scribble"
-                  d="M8 24C2 17 18 4 29 5C40 6 35 19 24 25C15 30 12 28 16 24C21 19 32 16 34 20C37 25 28 33 23 34C17 36 22 29 29 28C38 26 34 36 28 39C24 41 27 36 31 36C35 36 33 41 31 42L34 46">
-                </path>
-              </svg>
-            </span>
-            <p>単語も文法も知っているのに、<strong>会話になると頭が真っ白…</strong></p>
-          </li>
-          <li>
-            <span class="worry-list__icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" focusable="false">
-                <path class="worry-list__scribble"
-                  d="M8 24C2 17 18 4 29 5C40 6 35 19 24 25C15 30 12 28 16 24C21 19 32 16 34 20C37 25 28 33 23 34C17 36 22 29 29 28C38 26 34 36 28 39C24 41 27 36 31 36C35 36 33 41 31 42L34 46">
-                </path>
-              </svg>
-            </span>
-            <p>仕事・留学・旅の目標はあるのに、<strong>どう学ぶべきか分からない…</strong></p>
-          </li>
-          <li>
-            <span class="worry-list__icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" focusable="false">
-                <path class="worry-list__scribble"
-                  d="M8 24C2 17 18 4 29 5C40 6 35 19 24 25C15 30 12 28 16 24C21 19 32 16 34 20C37 25 28 33 23 34C17 36 22 29 29 28C38 26 34 36 28 39C24 41 27 36 31 36C35 36 33 41 31 42L34 46">
-                </path>
-              </svg>
-            </span>
-            <p>仕事や学校が忙しく、<strong>学習がいつも途中で止まってしまう…</strong></p>
-          </li>
-        </ul>
-        <p class="worries__answer">Neuvaは、その悩みを「最短ルート」でほどきます！</p>
-      </div>
-    </section>
-
-    <section class="mechanism" id="mechanism" aria-labelledby="mechanism-title">
-      <div class="inner">
-        <h2 class="sec-title sec-title--ink" id="mechanism-title"><span class="sec-title__marker">通じる力までの、3ステップ</span></h2>
-        <p class="sec-lead">「話して慣れる」土台に、ゴール逆算の仕組みを掛け合わせます！</p>
-        <ol class="mechanism-list">
-          <li class="mechanism-item">
-            <span class="mechanism-item__num">1</span>
-            <h3>診断</h3>
-            <p>今の「通じる／通じない」の境界を、会話の中で確認します。</p>
-            <div class="mechanism-item__illust-frame">
-              <picture>
-                <source srcset="./images/mech-diagnose.webp" type="image/webp">
-                <img class="mechanism-item__illust" src="./images/mech-diagnose.png" alt="" width="800" height="600"
-                loading="lazy" decoding="async">
-              </picture>
-            </div>
-          </li>
-          <li class="mechanism-item">
-            <span class="mechanism-item__num">2</span>
-            <h3>個別プラン</h3>
-            <p>目標と週の時間から、あなたのためだけの学習プランを組み立てます。</p>
-            <div class="mechanism-item__illust-frame">
-              <picture>
-                <source srcset="./images/mech-plan.webp" type="image/webp">
-                <img class="mechanism-item__illust" src="./images/mech-plan.png" alt="" width="800" height="600"
-                loading="lazy" decoding="async">
-              </picture>
-            </div>
-          </li>
-          <li class="mechanism-item">
-            <span class="mechanism-item__num">3</span>
-            <h3>通じるチェック</h3>
-            <p>定期的にAIで成長を数値化。伸び悩みを感覚で終わらせません。</p>
-            <div class="mechanism-item__illust-frame">
-              <picture>
-                <source srcset="./images/mech-check.webp" type="image/webp">
-                <img class="mechanism-item__illust" src="./images/mech-check.png" alt="" width="800" height="600"
-                loading="lazy" decoding="async">
-              </picture>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="style" id="style">
-      <div class="inner">
-        <h2 class="sec-title sec-title--ink"><span class="sec-title__marker">個別プランの中で、4つの学び方を組み合わせる</span></h2>
-        <p class="sec-lead">通学・オンライン・ライブ・アプリ。あなたのゴールと週の時間に合わせて、必要なものを選んで自由に組み立てられます。</p>
-        <div class="style-grid">
-          <article class="style-card">
-            <p class="style-card__label">通学</p>
-            <h3>駅近キャンパス</h3>
-            <p>担当講師と対面で話す量を確保。通じる実感をいちばん早く積めます。</p>
-            <img class="style-card__photo" src="./images/style-campus.png" alt="" width="640" height="360"
-              loading="lazy" decoding="async">
-          </article>
-          <article class="style-card">
-            <p class="style-card__label">オンライン</p>
-            <h3>ネイティヴ講師の教材動画</h3>
-            <p>好きな場所と時間で学ぶ。業界屈指のコンテンツ量。</p>
-            <img class="style-card__photo" src="./images/style-online-v2.png" alt="" width="1672" height="941"
-              loading="lazy" decoding="async">
-          </article>
-          <article class="style-card">
-            <p class="style-card__label">ライブ授業</p>
-            <h3>本番を想定した授業</h3>
-            <p>通学と同じように、講師とビデオ通話で会話レッスン。</p>
-            <img class="style-card__photo" src="./images/style-live.png" alt="" width="640" height="360" loading="lazy"
-              decoding="async">
-          </article>
-          <article class="style-card">
-            <p class="style-card__label">アプリ</p>
-            <h3>専用アプリですきま復習</h3>
-            <p>レッスンのフレーズを定着。クセになる人続出の専用アプリ。</p>
-            <img class="style-card__photo" src="./images/style-app-v2.png" alt="" width="1672" height="941"
-              loading="lazy" decoding="async">
-          </article>
-        </div>
-        <p class="style__note">どの組み合わせにするかは、体験時の<strong>個別学習プラン</strong>で一緒に決めます。</p>
-      </div>
-    </section>
-
-    <section class="points" id="points">
-      <div class="inner">
-        <h2 class="sec-title sec-title--ink"><span class="sec-title__marker">Neuvaが選ばれる<span class="num">3</span>つの理由</span></h2>
-
-        <article class="point-card">
-          <p class="point-tag">POINT 1</p>
-          <h3>一人ひとりに合わせた、学習プラン設計</h3>
-          <div class="point-card__body">
-            <div class="point-card__illust">
-              <picture>
-                <source srcset="./images/point1-plan-v3.webp" type="image/webp">
-                <img src="./images/point1-plan-v3.png" alt="目標から逆算した個別学習プランのイメージ" width="800" height="600" loading="lazy"
-                decoding="async">
-              </picture>
-            </div>
-            <p>
-              みんな同じカリキュラムではありません。仕事・旅・留学など、あなたのゴールと週の時間から<strong>学習プランを個別にカスタマイズ</strong>します。通学・オンライン・ライブ・アプリ、必要な組み合わせだけを組み立てる、Neuvaの最短ルート。
-            </p>
-          </div>
-        </article>
-
-        <article class="point-card">
-          <p class="point-tag">POINT 2</p>
-          <h3>ネイティヴ講師と話し、「通じる自信」を見える化</h3>
-          <div class="point-card__body">
-            <div class="point-card__illust">
-              <picture>
-                <source srcset="./images/point2-speak-v3.webp" type="image/webp">
-                <img src="./images/point2-speak-v3.png" alt="外国人講師との会話と成長の見える化のイメージ" width="800" height="600" loading="lazy"
-                decoding="async">
-              </picture>
-            </div>
-            <p>ネイティヴ講師とのレッスンで「通じた瞬間」を積み重ねます。体験時のレベル診断と<strong>AI定期チェックで成長を数値化</strong>するので、「伸び悩み」を感覚で終わらせません。</p>
-          </div>
-        </article>
-
-        <article class="point-card">
-          <p class="point-tag">POINT 3</p>
-          <h3>効率重視でも、月謝はお手頃</h3>
-          <div class="point-card__body">
-            <div class="point-card__illust">
-              <picture>
-                <source srcset="./images/point3-flex-v3.webp" type="image/webp">
-                <img src="./images/point3-flex-v3.png" alt="通学とオンラインを組み合わせた手頃な月謝のイメージ" width="800" height="600"
-                loading="lazy" decoding="async">
-              </picture>
-            </div>
-            <p>高いスクールと比べても遜色のないレッスン内容です。<strong>通学とオンラインを組み合わせ</strong>、必要な分だけ月謝で続けられます。</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="price" id="price">
-      <div class="inner">
-        <h2 class="sec-title sec-title--ink">レッスンスタイル・授業料</h2>
-        <p class="sec-lead">まずは2つの入り口から。体験時に最短ルートへ組み替えます。</p>
-        <div class="price-grid" role="radiogroup" aria-label="料金プランを選択">
-          <article class="price-card" role="radio" aria-checked="false" tabindex="-1" data-plan="ライトプラン">
-            <p class="price-card__rec">気軽に始めたい方におすすめ</p>
-            <h3>ライトプラン</h3>
-            <p class="price-card__desc">習慣化と基礎の「通じる」を作るグループレッスン。</p>
-            <ul class="tags">
-              <li>初心者</li>
-              <li>習慣化</li>
-              <li>基礎</li>
-              <li>効率</li>
-            </ul>
-            <dl class="price-card__meta">
-              <div>
-                <dt>人数</dt>
-                <dd>最大6名</dd>
-              </div>
-              <div>
-                <dt>時間</dt>
-                <dd>50分 / 週1</dd>
-              </div>
-            </dl>
-            <p class="price-card__yen"><span>11,000</span>円／月（税込）</p>
-            <p class="price-card__note">入会金・教材費は体験時にご案内</p>
-            <span class="price-card__select" aria-hidden="true">このプランを選ぶ</span>
-          </article>
-          <article class="price-card is-selected" role="radio" aria-checked="true" tabindex="0" data-plan="ゴールプラン">
-            <p class="price-card__rec price-card__rec--hot">本気で通じたい方におすすめ</p>
-            <h3>ゴールプラン</h3>
-            <p class="price-card__desc">少人数〜マンツーマンで、目標から逆算した実践式会話。</p>
-            <ul class="tags">
-              <li>中級〜</li>
-              <li>実践</li>
-              <li>発信力</li>
-              <li>最短</li>
-            </ul>
-            <dl class="price-card__meta">
-              <div>
-                <dt>人数</dt>
-                <dd>最大3名 / 1対1</dd>
-              </div>
-              <div>
-                <dt>時間</dt>
-                <dd>50分 / 週1〜</dd>
-              </div>
-            </dl>
-            <p class="price-card__yen"><span>24,200</span>円／月（税込）〜</p>
-            <p class="price-card__note">オンライン併用でコマ数を最適化できます</p>
-            <span class="price-card__select" aria-hidden="true">選択中</span>
-          </article>
-        </div>
-        <p class="price-plan-status" aria-live="polite">選択中のプラン：<strong>ゴールプラン</strong></p>
-        <ul class="check-box">
-          <li>毎週同じ曜日・時間で続けやすい</li>
-          <li>急な予定は振替可（プランによる）</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="voices">
-      <div class="inner">
-        <h2 class="sec-title sec-title--ink">こんな目標の方が学んでいます</h2>
-        <div class="voice-grid">
-          <article class="voice-card">
-            <picture class="voice-card__picture">
-              <source srcset="./images/voice-ks.webp" type="image/webp">
-              <img class="voice-card__photo" src="./images/voice-ks.jpg" alt="会社員・男性30代の受講者イメージ" width="800"
-                height="450" loading="lazy" decoding="async">
-            </picture>
-            <p class="voice-card__who">30代・K.S様</p>
-            <h3>海外拠点との会議で、自分の意見を言えるように</h3>
-            <p>「通じないかも」が先に立っていたのが、ゴール設計のあと会話の型が決まりました。3ヶ月で会議の最後に一言足せるようになりました。</p>
-          </article>
-
-          <article class="voice-card">
-            <picture class="voice-card__picture">
-              <source srcset="./images/voice-am.webp" type="image/webp">
-              <img class="voice-card__photo" src="./images/voice-am.jpg" alt="語学留学を目指す女性20代の受講者イメージ" width="800"
-                height="450" loading="lazy" decoding="async">
-            </picture>
-            <p class="voice-card__who">20代・A.M様</p>
-            <h3>語学学校に行く前に、授業についていける耳を</h3>
-            <p>単語暗記ばかりで伸び悩んでいました。ライブと通学を組み合わせ、聞き取り→即返答の回路ができたのが大きいです。</p>
-          </article>
-
-          <article class="voice-card">
-            <picture class="voice-card__picture">
-              <source srcset="./images/voice-yt.webp" type="image/webp">
-              <img class="voice-card__photo" src="./images/voice-yt.jpg" alt="海外1人旅を目指す女性40代の受講者イメージ" width="800"
-                height="450" loading="lazy" decoding="async">
-            </picture>
-            <p class="voice-card__who">40代・Y.T様</p>
-            <h3>ツアーじゃない旅で、現地の人と話したい</h3>
-            <p>自信がなくて店員さんに聞けませんでした。短いフレーズを実戦で使ううちに、自分から声をかけられるようになりました。</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="faq" id="faq">
-      <div class="inner">
-        <h2 class="sec-title sec-title--ink">よくある質問</h2>
-        <div class="faq-list">
-          <details open>
-            <summary tabindex="0"><span class="q">Q</span>英語に自信がなくても大丈夫ですか？</summary>
-            <p>はい。Neuvaの体験は「できない確認」ではなく、通じるための現在地確認です。初心者の方も、伸び悩み層の方も同じ流れで始められます。</p>
-          </details>
-          <details>
-            <summary tabindex="0"><span class="q">Q</span>効率よく上達できますか？</summary>
-            <p>目標から逆算して、必要な会話だけに絞ります。全部を均等にやるより、ゴールに効く順番で進めるのが最短ルートです。</p>
-          </details>
-          <details>
-            <summary tabindex="0"><span class="q">Q</span>みんな同じカリキュラムですか？</summary>
-            <p>いいえ。体験時のヒアリングとレベル診断をもとに、学習プランを一人ひとりカスタマイズします。教材も進度も、あなたのゴールに合わせて組み替えます。</p>
-          </details>
-          <details>
-            <summary tabindex="0"><span class="q">Q</span>月謝はどのくらいですか？</summary>
-            <p>ライトプランは税込11,000円／月から。ゴールプランは税込24,200円／月から。オンライン併用でコマの使い方を最適化できます。</p>
-          </details>
-          <details>
-            <summary tabindex="0"><span class="q">Q</span>通学とオンラインは併用できますか？</summary>
-            <p>できます。忙しい週はオンライン、通じる量を増やしたい週は通学、という使い方もできます。</p>
-          </details>
-          <details>
-            <summary tabindex="0"><span class="q">Q</span>留学や仕事の準備にも対応していますか？</summary>
-            <p>はい。語学学校・進学、英語を使う仕事、外資、海外ビジネス、一人旅まで、ゴール別に設計します。</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta" id="cta">
-      <div class="inner">
-        <p class="cta__catch">まずは、無料体験から。</p>
-        <h2>通じる自信への最短ルート</h2>
-        <form class="form" action="#" method="get">
-          <input type="hidden" name="plan" value="ゴールプラン">
-          <label><span class="form__label-text">お名前<span class="form__required" aria-hidden="true">*</span></span><input
-              type="text" name="name" autocomplete="name" placeholder="山田 太郎" required></label>
-          <label><span class="form__label-text">フリガナ<span class="form__required"
-                aria-hidden="true">*</span></span><input type="text" name="name_kana" placeholder="ヤマダ タロウ"
-              required></label>
-          <label><span class="form__label-text">メールアドレス<span class="form__required"
-                aria-hidden="true">*</span></span><input type="email" name="email" autocomplete="email"
-              placeholder="you@example.com" required></label>
-          <label><span class="form__label-text">ご希望の目標<span class="form__required" aria-hidden="true">*</span></span>
-            <select name="goal" required>
-              <option value="" selected disabled>選択してください</option>
-              <option>英語を使う仕事・外資就職</option>
-              <option>海外ビジネス・海外移住</option>
-              <option>ツアーじゃない旅行・外国人と交流</option>
-              <option>留学（語学学校・大学・大学院 etc.）</option>
-              <option>その他</option>
-            </select>
-          </label>
-          <label><span class="form__label-text">ご希望の日付<span class="form__required" aria-hidden="true">*</span></span>
-            <input type="date" name="preferred_date" required>
-          </label>
-          <label><span class="form__label-text">ご希望の時間<span class="form__required" aria-hidden="true">*</span></span>
-            <select name="preferred_time" required>
-              <option value="" selected disabled>選択してください</option>
-              <option value="09:00">09:00</option>
-              <option value="09:30">09:30</option>
-              <option value="10:00">10:00</option>
-              <option value="10:30">10:30</option>
-              <option value="11:00">11:00</option>
-              <option value="11:30">11:30</option>
-              <option value="12:00">12:00</option>
-              <option value="12:30">12:30</option>
-              <option value="13:00">13:00</option>
-              <option value="13:30">13:30</option>
-              <option value="14:00">14:00</option>
-              <option value="14:30">14:30</option>
-              <option value="15:00">15:00</option>
-              <option value="15:30">15:30</option>
-              <option value="16:00">16:00</option>
-              <option value="16:30">16:30</option>
-              <option value="17:00">17:00</option>
-              <option value="17:30">17:30</option>
-              <option value="18:00">18:00</option>
-              <option value="18:30">18:30</option>
-              <option value="19:00">19:00</option>
-              <option value="19:30">19:30</option>
-              <option value="20:00">20:00</option>
-              <option value="20:30">20:30</option>
-              <option value="21:00">21:00</option>
-            </select>
-          </label>
-          <button type="submit" class="btn btn--cta btn--lg">無料体験を予約する</button>
-        </form>
-        <div class="phone-reservation">
-          <p class="phone-reservation__lead">お電話での予約はこちら</p>
-          <div class="phone-reservation__info">
-            <span class="phone-reservation__tag" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="16" height="16" focusable="false">
-                <path
-                  d="M6.6 2.8 9.4 7a1.5 1.5 0 0 1-.2 1.8l-1.5 1.5a15.8 15.8 0 0 0 6 6l1.5-1.5a1.5 1.5 0 0 1 1.8-.2l4.2 2.8a1.5 1.5 0 0 1 .6 1.7l-.6 2.3a1.5 1.5 0 0 1-1.5 1.1C9.7 22.5 1.5 14.3 1.5 4.3a1.5 1.5 0 0 1 1.1-1.5l2.3-.6a1.5 1.5 0 0 1 1.7.6Z" />
-              </svg>
-            </span>
-            <a class="phone-reservation__number" href="tel:0120000000"
-              aria-label="電話で無料体験を予約する 0120-000-000">0120-000-000</a>
-            <span class="phone-reservation__hours">受付 10:00–20:00（架空）</span>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <a class="page-top" href="#top" aria-label="ページ上部へ戻る">
-    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-      <path d="m6.5 14.5 5.5-5 5.5 5" />
-    </svg>
-    <span>TOP</span>
-  </a>
-
-  <footer class="footer">
-    <div class="footer__inner">
-      <p class="footer__logo">Neuva</p>
-      <ul>
-        <li><a href="#">会社概要</a></li>
-        <li><a href="#">プライバシーポリシー</a></li>
-      </ul>
-      <p class="copy">※本サイトは架空のデモサイトです。掲載の画像は素材であり、実在の企業・サービス・人物とは関係ありません。<br>
-        画像出典：<a href="https://www.pexels.com/ja-jp/" target="_blank">Pexels</a><br>
-        COPYRIGHT ©Neuva (Fictional) ALL RIGHTS RESERVED.
-      </p>
-    </div>
-  </footer>
-
-  <script src="./main.js"></script>
-</body>
-
+    <script src="./main.js"></script>
+  </body>
 </html>
