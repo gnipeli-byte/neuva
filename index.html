@@ -78,13 +78,25 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://api.fontshare.com" />
+    <!-- 英字の見出し用フォント：全端末 -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=M+PLUS+2:wght@400;500;700;900&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap"
       rel="stylesheet"
+      media="print"
+      onload="this.media = 'all'"
+    />
+    <!-- 日本語フォント：画面幅769px以上だけ -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=M+PLUS+2:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media = '(min-width: 769px)'"
     />
     <link
       href="https://api.fontshare.com/v2/css?f%5B%5D=chillax@600&amp;display=swap"
       rel="stylesheet"
+      media="print"
+      onload="this.media = 'all'"
     />
     <link rel="stylesheet" href="./style.css" />
   </head>
@@ -169,7 +181,6 @@
               </div>
             </div>
             <aside class="price-entry" aria-label="料金の目安">
-              <span class="price-entry__label">始めやすい</span>
               <p class="price-entry__text">
                 月々<span class="price-entry__yen">11,000</span
                 >円〜で、駅前もオンラインも。
@@ -196,10 +207,10 @@
                   type="image/webp"
                 />
                 <img
-                  src="./images/teacher-1-cutout.png"
+                  src="./images/teacher-1-cutout.webp"
                   alt="英会話講師のイメージ"
-                  width="800"
-                  height="1067"
+                  width="480"
+                  height="640"
                   loading="lazy"
                   decoding="async"
                 />
@@ -212,10 +223,10 @@
                   type="image/webp"
                 />
                 <img
-                  src="./images/teacher-2-cutout.png"
+                  src="./images/teacher-2-cutout.webp"
                   alt="英会話講師のイメージ"
-                  width="800"
-                  height="1067"
+                  width="480"
+                  height="640"
                   loading="lazy"
                   decoding="async"
                 />
@@ -228,10 +239,10 @@
                   type="image/webp"
                 />
                 <img
-                  src="./images/teacher-3-cutout.png"
+                  src="./images/teacher-3-cutout.webp"
                   alt="英会話講師のイメージ"
-                  width="800"
-                  height="1067"
+                  width="480"
+                  height="640"
                   loading="lazy"
                   decoding="async"
                 />
@@ -261,14 +272,10 @@
           <ul class="worry-list">
             <li>
               <span class="worry-list__icon" aria-hidden="true">
-                <svg viewBox="0 0 32 32" focusable="false">
-                  <path
-                    class="worry-list__bubble"
-                    d="M16 3.8C8.5 3.8 2.5 8.9 2.5 15.2S8.5 26.6 16 26.6c1.8 0 3.6-.3 5.2-.9l7.3 3.1-2.3-5.6c2.1-2.1 3.3-4.9 3.3-8C29.5 8.9 23.5 3.8 16 3.8Z"
-                  ></path>
+                <svg viewBox="0 0 48 48" focusable="false">
                   <path
                     class="worry-list__scribble"
-                    d="M9.5 16C8 11 13 9 16 12C20 8 24 13 21 16C25 19 20 23 16.5 20C13 24 8 21 11 17C7 15 10 10 14 12C16 8 22 10 20 14C24 16 21 22 17 19C15 23 9 20 12 16C9 13 13 9 17 12C21 10 23 15 20 18C18 22 12 22 11 18C8 17 9 13 13 13C14 10 20 11 21 15C23 18 18 21 15 19C11 21 8 18 9.5 16"
+                    d="M8 24C2 17 18 4 29 5C40 6 35 19 24 25C15 30 12 28 16 24C21 19 32 16 34 20C37 25 28 33 23 34C17 36 22 29 29 28C38 26 34 36 28 39C24 41 27 36 31 36C35 36 33 41 31 42L34 46"
                   ></path>
                 </svg>
               </span>
@@ -278,14 +285,10 @@
             </li>
             <li>
               <span class="worry-list__icon" aria-hidden="true">
-                <svg viewBox="0 0 32 32" focusable="false">
-                  <path
-                    class="worry-list__bubble"
-                    d="M16 3.8C8.5 3.8 2.5 8.9 2.5 15.2S8.5 26.6 16 26.6c1.8 0 3.6-.3 5.2-.9l7.3 3.1-2.3-5.6c2.1-2.1 3.3-4.9 3.3-8C29.5 8.9 23.5 3.8 16 3.8Z"
-                  ></path>
+                <svg viewBox="0 0 48 48" focusable="false">
                   <path
                     class="worry-list__scribble"
-                    d="M9.5 16C8 11 13 9 16 12C20 8 24 13 21 16C25 19 20 23 16.5 20C13 24 8 21 11 17C7 15 10 10 14 12C16 8 22 10 20 14C24 16 21 22 17 19C15 23 9 20 12 16C9 13 13 9 17 12C21 10 23 15 20 18C18 22 12 22 11 18C8 17 9 13 13 13C14 10 20 11 21 15C23 18 18 21 15 19C11 21 8 18 9.5 16"
+                    d="M8 24C2 17 18 4 29 5C40 6 35 19 24 25C15 30 12 28 16 24C21 19 32 16 34 20C37 25 28 33 23 34C17 36 22 29 29 28C38 26 34 36 28 39C24 41 27 36 31 36C35 36 33 41 31 42L34 46"
                   ></path>
                 </svg>
               </span>
@@ -297,14 +300,10 @@
             </li>
             <li>
               <span class="worry-list__icon" aria-hidden="true">
-                <svg viewBox="0 0 32 32" focusable="false">
-                  <path
-                    class="worry-list__bubble"
-                    d="M16 3.8C8.5 3.8 2.5 8.9 2.5 15.2S8.5 26.6 16 26.6c1.8 0 3.6-.3 5.2-.9l7.3 3.1-2.3-5.6c2.1-2.1 3.3-4.9 3.3-8C29.5 8.9 23.5 3.8 16 3.8Z"
-                  ></path>
+                <svg viewBox="0 0 48 48" focusable="false">
                   <path
                     class="worry-list__scribble"
-                    d="M9.5 16C8 11 13 9 16 12C20 8 24 13 21 16C25 19 20 23 16.5 20C13 24 8 21 11 17C7 15 10 10 14 12C16 8 22 10 20 14C24 16 21 22 17 19C15 23 9 20 12 16C9 13 13 9 17 12C21 10 23 15 20 18C18 22 12 22 11 18C8 17 9 13 13 13C14 10 20 11 21 15C23 18 18 21 15 19C11 21 8 18 9.5 16"
+                    d="M8 24C2 17 18 4 29 5C40 6 35 19 24 25C15 30 12 28 16 24C21 19 32 16 34 20C37 25 28 33 23 34C17 36 22 29 29 28C38 26 34 36 28 39C24 41 27 36 31 36C35 36 33 41 31 42L34 46"
                   ></path>
                 </svg>
               </span>
@@ -316,14 +315,10 @@
             </li>
             <li>
               <span class="worry-list__icon" aria-hidden="true">
-                <svg viewBox="0 0 32 32" focusable="false">
-                  <path
-                    class="worry-list__bubble"
-                    d="M16 3.8C8.5 3.8 2.5 8.9 2.5 15.2S8.5 26.6 16 26.6c1.8 0 3.6-.3 5.2-.9l7.3 3.1-2.3-5.6c2.1-2.1 3.3-4.9 3.3-8C29.5 8.9 23.5 3.8 16 3.8Z"
-                  ></path>
+                <svg viewBox="0 0 48 48" focusable="false">
                   <path
                     class="worry-list__scribble"
-                    d="M9.5 16C8 11 13 9 16 12C20 8 24 13 21 16C25 19 20 23 16.5 20C13 24 8 21 11 17C7 15 10 10 14 12C16 8 22 10 20 14C24 16 21 22 17 19C15 23 9 20 12 16C9 13 13 9 17 12C21 10 23 15 20 18C18 22 12 22 11 18C8 17 9 13 13 13C14 10 20 11 21 15C23 18 18 21 15 19C11 21 8 18 9.5 16"
+                    d="M8 24C2 17 18 4 29 5C40 6 35 19 24 25C15 30 12 28 16 24C21 19 32 16 34 20C37 25 28 33 23 34C17 36 22 29 29 28C38 26 34 36 28 39C24 41 27 36 31 36C35 36 33 41 31 42L34 46"
                   ></path>
                 </svg>
               </span>
@@ -358,15 +353,21 @@
               <h3>診断</h3>
               <p>今の「通じる／通じない」の境界を、会話の中で確認します。</p>
               <div class="mechanism-item__illust-frame">
-                <img
-                  class="mechanism-item__illust"
-                  src="./images/mech-diagnose.png"
-                  alt=""
-                  width="400"
-                  height="300"
-                  loading="lazy"
-                  decoding="async"
-                />
+                <picture>
+                  <source
+                    srcset="./images/mech-diagnose.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    class="mechanism-item__illust"
+                    src="./images/mech-diagnose.webp"
+                    alt=""
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
               </div>
             </li>
             <li class="mechanism-item">
@@ -376,15 +377,18 @@
                 目標と週の時間から、あなたのためだけの学習プランを組み立てます。
               </p>
               <div class="mechanism-item__illust-frame">
-                <img
-                  class="mechanism-item__illust"
-                  src="./images/mech-plan.png"
-                  alt=""
-                  width="400"
-                  height="300"
-                  loading="lazy"
-                  decoding="async"
-                />
+                <picture>
+                  <source srcset="./images/mech-plan.webp" type="image/webp" />
+                  <img
+                    class="mechanism-item__illust"
+                    src="./images/mech-plan.webp"
+                    alt=""
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
               </div>
             </li>
             <li class="mechanism-item">
@@ -392,15 +396,18 @@
               <h3>通じるチェック</h3>
               <p>定期的にAIで成長を数値化。伸び悩みを感覚で終わらせません。</p>
               <div class="mechanism-item__illust-frame">
-                <img
-                  class="mechanism-item__illust"
-                  src="./images/mech-check.png"
-                  alt=""
-                  width="400"
-                  height="300"
-                  loading="lazy"
-                  decoding="async"
-                />
+                <picture>
+                  <source srcset="./images/mech-check.webp" type="image/webp" />
+                  <img
+                    class="mechanism-item__illust"
+                    src="./images/mech-check.webp"
+                    alt=""
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
               </div>
             </li>
           </ol>
@@ -424,57 +431,72 @@
               <p>
                 担当講師と対面で話す量を確保。通じる実感をいちばん早く積めます。
               </p>
-              <img
-                class="style-card__photo"
-                src="./images/style-campus.png"
-                alt=""
-                width="640"
-                height="360"
-                loading="lazy"
-                decoding="async"
-              />
+              <picture>
+                <source srcset="./images/style-campus.webp" type="image/webp" />
+                <img
+                  class="style-card__photo"
+                  src="./images/style-campus.jpg"
+                  alt="室内で教室に座っている外国人講師と日本人生徒"
+                  width="640"
+                  height="360"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
             </article>
             <article class="style-card">
               <p class="style-card__label">オンライン</p>
               <h3>ネイティヴ講師の教材動画</h3>
               <p>好きな場所と時間で学ぶ。業界屈指のコンテンツ量。</p>
-              <img
-                class="style-card__photo"
-                src="./images/style-online-v2.png"
-                alt=""
-                width="1672"
-                height="941"
-                loading="lazy"
-                decoding="async"
-              />
+              <picture>
+                <source
+                  srcset="./images/style-online-v2.webp"
+                  type="image/webp"
+                />
+                <img
+                  class="style-card__photo"
+                  src="./images/style-online-v2.jpg"
+                  alt="自宅の部屋で夜オンライン学習をしている女性"
+                  width="640"
+                  height="360"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
             </article>
             <article class="style-card">
               <p class="style-card__label">ライブ授業</p>
               <h3>本番を想定した授業</h3>
               <p>通学と同じように、講師とビデオ通話で会話レッスン。</p>
-              <img
-                class="style-card__photo"
-                src="./images/style-live.png"
-                alt=""
-                width="640"
-                height="360"
-                loading="lazy"
-                decoding="async"
-              />
+              <picture>
+                <source srcset="./images/style-live.webp" type="image/webp" />
+                <img
+                  class="style-card__photo"
+                  src="./images/style-live.jpg"
+                  alt="自宅でパソコンのビデオ通話で授業を受ける後ろ姿の男性"
+                  width="640"
+                  height="360"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
             </article>
             <article class="style-card">
               <p class="style-card__label">アプリ</p>
               <h3>専用アプリですきま復習</h3>
               <p>レッスンのフレーズを定着。クセになる人続出の専用アプリ。</p>
-              <img
-                class="style-card__photo"
-                src="./images/style-app-v2.png"
-                alt=""
-                width="1672"
-                height="941"
-                loading="lazy"
-                decoding="async"
-              />
+              <picture>
+                <source srcset="./images/style-app-v2.webp" type="image/webp" />
+                <img
+                  class="style-card__photo"
+                  src="./images/style-app-v2.jpg"
+                  alt="電車をホームで待ちながらスマホアプリで学ぶ女性"
+                  width="640"
+                  height="360"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
             </article>
           </div>
           <p class="style__note">
@@ -496,14 +518,20 @@
             <h3>一人ひとりに合わせた、学習プラン設計</h3>
             <div class="point-card__body">
               <div class="point-card__illust">
-                <img
-                  src="./images/point1-plan.png"
-                  alt="目標から逆算した個別学習プランのイメージ"
-                  width="400"
-                  height="300"
-                  loading="lazy"
-                  decoding="async"
-                />
+                <picture>
+                  <source
+                    srcset="./images/point1-plan-v3.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="./images/point1-plan-v3.webp"
+                    alt="目標から逆算した個別学習プランのイメージ"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
               </div>
               <p>
                 みんな同じカリキュラムではありません。仕事・旅・留学など、あなたのゴールと週の時間から<strong>学習プランを個別にカスタマイズ</strong>します。通学・オンライン・ライブ・アプリ、必要な組み合わせだけを組み立てる、Neuvaの最短ルート。
@@ -516,14 +544,20 @@
             <h3>ネイティヴ講師と話し、「通じる自信」を見える化</h3>
             <div class="point-card__body">
               <div class="point-card__illust">
-                <img
-                  src="./images/point2-speak.png"
-                  alt="外国人講師との会話と成長の見える化のイメージ"
-                  width="400"
-                  height="300"
-                  loading="lazy"
-                  decoding="async"
-                />
+                <picture>
+                  <source
+                    srcset="./images/point2-speak-v3.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="./images/point2-speak-v3.webp"
+                    alt="外国人講師との会話と成長の見える化のイメージ"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
               </div>
               <p>
                 <strong>ネイティヴ講師</strong
@@ -537,17 +571,23 @@
             <h3>効率重視でも、月謝はお手頃</h3>
             <div class="point-card__body">
               <div class="point-card__illust">
-                <img
-                  src="./images/point3-flex.png"
-                  alt="通学とオンラインを組み合わせた手頃な月謝のイメージ"
-                  width="400"
-                  height="300"
-                  loading="lazy"
-                  decoding="async"
-                />
+                <picture>
+                  <source
+                    srcset="./images/point3-flex-v3.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="./images/point3-flex-v3.webp"
+                    alt="通学とオンラインを組み合わせた手頃な月謝のイメージ"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
               </div>
               <p>
-                高いスクールと比べても遜色のないレッスン内容です。通学とオンラインを組み合わせ、<strong>必要な分だけ月謝で</strong>続けられます。
+                高いスクールと比べても遜色のないレッスン内容です。<strong>通学とオンラインを組み合わせ</strong>、必要な分だけ月謝で続けられます。
               </p>
             </div>
           </article>
