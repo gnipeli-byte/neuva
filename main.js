@@ -3,12 +3,68 @@
   const nav = document.getElementById("nav");
   const navLinks = [...document.querySelectorAll(".nav__list a[href^='#']")];
 
-  navLinks.forEach((link) => {
+  const navSections = navLinks.map((link) => ({
+    link,
+    section: document.getElementById(link.hash.slice(1)),
+  })).filter(({ section }) => section);
+  let returningToTop = false;
+  let topScrollTimer;
+  let navUpdatePending = false;
+
+  const clearCurrentNav = () => {
+    navLinks.forEach((link) => link.removeAttribute("aria-current"));
+  };
+
+  const updateCurrentNav = () => {
+    if (returningToTop) return;
+    const headerBottom = document.querySelector(".header")?.getBoundingClientRect().bottom || 0;
+    const sectionLine = headerBottom + 13;
+    const current = navSections.find(({ section }) => {
+      const bounds = section.getBoundingClientRect();
+      return bounds.top <= sectionLine && bounds.bottom > sectionLine;
+    });
+    clearCurrentNav();
+    current?.link.setAttribute("aria-current", "location");
+  };
+
+  const scheduleNavUpdate = () => {
+    if (navUpdatePending) return;
+    navUpdatePending = true;
+    window.requestAnimationFrame(() => {
+      navUpdatePending = false;
+      updateCurrentNav();
+    });
+  };
+
+  const finishTopScroll = () => {
+    if (!returningToTop) return;
+    clearTimeout(topScrollTimer);
+    returningToTop = false;
+    scheduleNavUpdate();
+  };
+
+  document.querySelectorAll("a[href='#top']").forEach((link) => {
     link.addEventListener("click", () => {
-      navLinks.forEach((item) => item.removeAttribute("aria-current"));
-      link.setAttribute("aria-current", "location");
+      returningToTop = true;
+      clearCurrentNav();
+      clearTimeout(topScrollTimer);
+      topScrollTimer = setTimeout(finishTopScroll, 180);
     });
   });
+
+  window.addEventListener("scroll", () => {
+    if (returningToTop) {
+      clearTimeout(topScrollTimer);
+      topScrollTimer = setTimeout(finishTopScroll, 180);
+      return;
+    }
+    scheduleNavUpdate();
+  }, { passive: true });
+  window.addEventListener("scrollend", finishTopScroll);
+  ["resize", "load", "pageshow"].forEach((event) => {
+    window.addEventListener(event, scheduleNavUpdate);
+  });
+  updateCurrentNav();
 
   if (hamburger && nav) {
     let transitionTimer;
